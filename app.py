@@ -1,5 +1,6 @@
 from flask import Flask
 app = Flask(__name__)
+# YOOO THIS SHIT IS LITTTTTT
 
 @app.route('/')
 def index():
